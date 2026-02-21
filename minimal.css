@@ -1,0 +1,93 @@
+/* Hide banner and latest news on welcome page */
+.bga-homepage > .col-span-full:nth-child(1),
+.bga-homepage > .col-span-full:nth-child(2) {
+  display: none !important;
+}
+
+/* Hide games section (New, Trending, Recommended) */
+.bga-homepage__games-section {
+  display: none !important;
+}
+
+/* Hide tutorial section ("How to play...") */
+.bga-homepage > .col-span-full:has(.bga-discover) {
+  display: none !important;
+}
+
+/* Hide "Play more!" and "Hall of fame" sections */
+.bga-homepage__pre-footer > :nth-child(2),
+.bga-homepage__pre-footer > :nth-child(3) {
+  display: none !important;
+}
+
+/* Hide shortcuts bar and time jokers on gameinprogress */
+#main-content > div > .flex.items-center {
+  display: none !important;
+}
+
+/* Hide "More on #BGA" and everything below it on gameinprogress */
+#section-tournament ~ div {
+  display: none !important;
+}
+
+/* Hide emoji mascots and footer */
+.bga-homepage__emoji-footer {
+  display: none !important;
+}
+#overall-footer {
+  display: none !important;
+}
+
+/* === Reorganize welcome page layout === */
+
+/* Flatten content and pre-footer into the homepage grid */
+.bga-homepage__content {
+  display: contents !important;
+}
+
+/* Reconfigure the homepage as a 3-column grid */
+.bga-homepage {
+  grid-template-columns: 32px 1fr 1fr 1fr 32px !important;
+  grid-template-rows: auto auto auto !important;
+  gap: 24px 24px !important;
+}
+
+/* Newsfeed+Tournaments wrapper: span columns 2-3 */
+.bga-homepage__newsfeed-torunaments-section {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 !important;
+}
+/* Inner flex column: switch to side-by-side */
+.bga-homepage__newsfeed-torunaments-section div.relative.flex.flex-col {
+  flex-direction: row !important;
+  gap: 24px !important;
+}
+/* Each child takes equal width */
+.bga-homepage__newsfeed-torunaments-section div.relative.flex.flex-col > * {
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+/* Hide the separator */
+.bga-homepage__newsfeed-torunaments-section .relative.h-0 {
+  display: none !important;
+}
+
+/* Achievements: column 4, row 2 - pull from pre-footer */
+.bga-homepage__pre-footer {
+  display: contents !important;
+}
+.bga-homepage__pre-footer > :first-child {
+  grid-column: 4 !important;
+  grid-row: 2 !important;
+}
+
+/* Hide "Service status" label */
+.bga-homepage__service-status-section .homepage-section__title {
+  display: none !important;
+}
+/* Service status: full width row 1 */
+.bga-homepage__service-status-section {
+  grid-column: 2 / 5 !important;
+  grid-row: 1 !important;
+}
