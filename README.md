@@ -56,6 +56,7 @@ A minimalistic theme that removes distractions and reorganizes the remaining con
 
 **Removed:**
 - Site footer (on all pages)
+- Friends going online/offline chat notifications
 
 ## Notes
 

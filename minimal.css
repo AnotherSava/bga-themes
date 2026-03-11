@@ -30,6 +30,11 @@
   display: none !important;
 }
 
+/* Hide friends going online/offline chat messages */
+.notif_playerstatus {
+  display: none !important;
+}
+
 /* Hide emoji mascots and footer */
 .bga-homepage__emoji-footer {
   display: none !important;
